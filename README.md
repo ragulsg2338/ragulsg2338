@@ -1,7 +1,7 @@
 <!-- PERSONAL BRAND BANNER -->
 
 <p align="center">
-  <img src="./banner.webp" width="100%" alt="Build. Grow. Serve."/>
+  <img src="./banner.png" width="100%" alt="Build. Grow. Serve."/>
 </p>
 
 <h1 align="center">Hi, I'm Ragul SG 👋</h1>
