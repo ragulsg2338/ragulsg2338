@@ -1,68 +1,35 @@
 <img src="./Banner.png" width="100%" alt="Build. Grow. Serve.">
 
-<h1 align="center">Hi, I'm Ragul SG 👋</h1>
+# Hi, I'm Ragul SG 👋
 
-<p align="center">
-  <b>AI & ML Undergraduate · Developer · Technology Enthusiast</b>
-</p>
+**AI & ML Undergraduate | Developer | Technology Enthusiast**
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Artificial_Intelligence-6200EE?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Data_Science-0066FF?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Software_Development-FF7900?style=flat-square"/>
-</p>
+I'm a B.Tech Artificial Intelligence and Machine Learning undergraduate at SIMATS Engineering, Chennai, passionate about learning, building and innovation.
 
-## 👨‍💻 About Me
+🏆 **Certificate of Merit — 99th percentile among 3,389 students.**
 
-I'm a B.Tech Artificial Intelligence and Machine Learning undergraduate at **SIMATS Engineering, Chennai**, passionate about technology, research and developing meaningful solutions.
+## 🎯 Interests
 
-- 🏆 Certificate of Merit — 99th percentile among 3,389 students.
-- 🌱 Exploring emerging technologies and intelligent systems.
-- 🤝 Open to collaboration, research and open-source contributions.
+![AI & ML](https://img.shields.io/badge/AI_%26_ML-6200EE?style=flat-square)
+![Data Science](https://img.shields.io/badge/Data_Science-0066FF?style=flat-square)
+![Computer Vision](https://img.shields.io/badge/Computer_Vision-FF7900?style=flat-square)
+![Cloud Computing](https://img.shields.io/badge/Cloud_Computing-6200EE?style=flat-square)
+![Software Development](https://img.shields.io/badge/Software_Development-0066FF?style=flat-square)
 
-## 🛠️ Technical Skills
+## 🛠️ Technologies
 
-**Languages**
+<img src="https://skillicons.dev/icons?i=python,c,cpp,java,r,html,css,js,react,nodejs,mysql,mongodb,aws,git,github,vscode,opencv&perline=9" />
 
-<img src="https://skillicons.dev/icons?i=python,c,cpp,java,js,r" />
+## 🚀 Projects
 
-**Development**
-
-<img src="https://skillicons.dev/icons?i=html,css,react,nodejs" />
-
-**Databases & Cloud**
-
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres,aws" />
-
-**Tools & Platforms**
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,opencv,arduino" />
-
-## 🎯 Areas of Interest
-
-- Artificial Intelligence & Machine Learning
-- Data Science & Analytics
-- Deep Learning & Computer Vision
-- Cloud Computing & DevSecOps
-- Software Development
-- Research & Innovation
-
-## 🚀 Featured Projects
-
-| Project | Description |
-|:---|:---|
-| [RescueCast](https://github.com/ragulsg2338/RescueCast) | Weather, disaster risk analytics and community preparedness. |
-| [Campify](https://github.com/ragulsg2338/Campify) | Intelligent full-stack smart campus platform. |
+- **[RescueCast](https://github.com/ragulsg2338/RescueCast)** — Disaster risk analytics and community preparedness.
+- **[Campify](https://github.com/ragulsg2338/Campify)** — Intelligent smart campus platform.
 
 ## 🎓 Academic Portfolio
 
-Explore my coursework, laboratory programs, assignments and capstone projects.
-
-[![Academic GitHub](https://img.shields.io/badge/Academic_GitHub-ragulsg--simats-6200EE?style=flat-square&logo=github&logoColor=white)](https://github.com/ragulsg-simats)
+Coursework, laboratory programs and academic projects — [@ragulsg-simats](https://github.com/ragulsg-simats)
 
 ---
-
-## 🌐 Connect With Me
 
 <p align="center">
   <a href="https://www.linkedin.com/in/ragulsg2338/">
@@ -80,6 +47,5 @@ Explore my coursework, laboratory programs, assignments and capstone projects.
 </p>
 
 <p align="center">
-  <b>Build. Grow. Serve.</b><br/>
-  Learning today. Innovating tomorrow.
+  <b>Learning today. Innovating tomorrow.</b>
 </p>
