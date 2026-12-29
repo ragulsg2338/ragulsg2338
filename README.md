@@ -1,28 +1,40 @@
 <img src="./Banner.png" width="100%" alt="Build. Grow. Serve.">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/name-dark.png">
-  <img src="./assets/name.png" width="258" alt="Hi, I’m Ragul SG.">
-</picture>
+# Hi, I'm Ragul SG 👋
 
-I study Artificial Intelligence and Machine Learning at **SIMATS Engineering** in Chennai. I use Python, R and C++ to build web apps and explore data.
+**AI & ML Undergraduate · Developer · Technology Enthusiast**
 
-I earned a **Certificate of Merit** for placing in the 99th percentile among 3,389 students.
+I'm a B.Tech Artificial Intelligence and Machine Learning undergraduate at SIMATS Engineering, Chennai. Passionate about technology, research and building solutions to real-world problems.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/work-dark.png">
-  <img src="./assets/work.png" width="174" alt="Selected work.">
-</picture>
+🏆 Certificate of Merit recipient — 99th percentile among 3,389 students.
 
-**[RescueCast](https://github.com/ragulsg2338/RescueCast)** · An R Shiny app for checking weather alerts and finding nearby relief services in India.
+## Technical Skills
 
-**[Campify](https://github.com/ragulsg2338/Campify)** · A campus app for booking shared resources and messaging classmates in real time.
+- **Programming:** Python, C, C++, R, Java, JavaScript
+- **Development:** HTML, CSS, React, Node.js
+- **Databases:** MySQL, MongoDB, PostgreSQL
+- **Tools:** Git, GitHub, AWS, OpenCV, Linux
 
-I keep my coursework, lab programs and capstone projects at **[@ragulsg-simats](https://github.com/ragulsg-simats)**.
+## Areas of Interest
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/contact-dark.png">
-  <img src="./assets/contact.png" width="150" alt="Get in touch.">
-</picture>
+Artificial Intelligence · Machine Learning · Data Science · Computer Vision · Cloud Computing · Software Development
 
-[Email](mailto:ragulsg23@gmail.com)　·　[LinkedIn](https://www.linkedin.com/in/ragulsg2338/)　·　[X](https://x.com/ragulsg2338)
+## Featured Projects
+
+- **[RescueCast](https://github.com/ragulsg2338/RescueCast)** — Weather, disaster risk analytics and community preparedness.
+- **[Campify](https://github.com/ragulsg2338/Campify)** — Intelligent full-stack smart campus platform.
+
+## Academic Portfolio
+
+Explore my coursework, laboratory programs, assignments and capstone projects at [@ragulsg-simats](https://github.com/ragulsg-simats).
+
+---
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/ragulsg2338/">LinkedIn</a> ·
+  <a href="https://x.com/ragulsg2338">X</a> ·
+  <a href="https://leetcode.com/u/ragulsg23/">LeetCode</a> ·
+  <a href="mailto:ragulsg23@gmail.com">Email</a>
+</p>
+
+<p align="center"><b>Learning today. Innovating tomorrow.</b></p>
