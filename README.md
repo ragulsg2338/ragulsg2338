@@ -1,4 +1,4 @@
-<img src="./Banner.png" width="100%" alt="Build. Grow. Serve.">
+<img src="./banner github.png" width="100%" alt="Build. Grow. Serve.">
 
 # Hi, I'm Ragul SG 👋
 
