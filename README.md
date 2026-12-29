@@ -1,40 +1,85 @@
 <img src="./Banner.png" width="100%" alt="Build. Grow. Serve.">
 
-# Hi, I'm Ragul SG 👋
+<h1 align="center">Hi, I'm Ragul SG 👋</h1>
 
-**AI & ML Undergraduate · Developer · Technology Enthusiast**
+<p align="center">
+  <b>AI & ML Undergraduate · Developer · Technology Enthusiast</b>
+</p>
 
-I'm a B.Tech Artificial Intelligence and Machine Learning undergraduate at SIMATS Engineering, Chennai. Passionate about technology, research and building solutions to real-world problems.
+<p align="center">
+  <img src="https://img.shields.io/badge/Artificial_Intelligence-6200EE?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Data_Science-0066FF?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Software_Development-FF7900?style=flat-square"/>
+</p>
 
-🏆 Certificate of Merit recipient — 99th percentile among 3,389 students.
+## 👨‍💻 About Me
 
-## Technical Skills
+I'm a B.Tech Artificial Intelligence and Machine Learning undergraduate at **SIMATS Engineering, Chennai**, passionate about technology, research and developing meaningful solutions.
 
-- **Programming:** Python, C, C++, R, Java, JavaScript
-- **Development:** HTML, CSS, React, Node.js
-- **Databases:** MySQL, MongoDB, PostgreSQL
-- **Tools:** Git, GitHub, AWS, OpenCV, Linux
+- 🏆 Certificate of Merit — 99th percentile among 3,389 students.
+- 🌱 Exploring emerging technologies and intelligent systems.
+- 🤝 Open to collaboration, research and open-source contributions.
 
-## Areas of Interest
+## 🛠️ Technical Skills
 
-Artificial Intelligence · Machine Learning · Data Science · Computer Vision · Cloud Computing · Software Development
+**Languages**
 
-## Featured Projects
+<img src="https://skillicons.dev/icons?i=python,c,cpp,java,js,r" />
 
-- **[RescueCast](https://github.com/ragulsg2338/RescueCast)** — Weather, disaster risk analytics and community preparedness.
-- **[Campify](https://github.com/ragulsg2338/Campify)** — Intelligent full-stack smart campus platform.
+**Development**
 
-## Academic Portfolio
+<img src="https://skillicons.dev/icons?i=html,css,react,nodejs" />
 
-Explore my coursework, laboratory programs, assignments and capstone projects at [@ragulsg-simats](https://github.com/ragulsg-simats).
+**Databases & Cloud**
+
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres,aws" />
+
+**Tools & Platforms**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,opencv,arduino" />
+
+## 🎯 Areas of Interest
+
+- Artificial Intelligence & Machine Learning
+- Data Science & Analytics
+- Deep Learning & Computer Vision
+- Cloud Computing & DevSecOps
+- Software Development
+- Research & Innovation
+
+## 🚀 Featured Projects
+
+| Project | Description |
+|:---|:---|
+| [RescueCast](https://github.com/ragulsg2338/RescueCast) | Weather, disaster risk analytics and community preparedness. |
+| [Campify](https://github.com/ragulsg2338/Campify) | Intelligent full-stack smart campus platform. |
+
+## 🎓 Academic Portfolio
+
+Explore my coursework, laboratory programs, assignments and capstone projects.
+
+[![Academic GitHub](https://img.shields.io/badge/Academic_GitHub-ragulsg--simats-6200EE?style=flat-square&logo=github&logoColor=white)](https://github.com/ragulsg-simats)
 
 ---
 
+## 🌐 Connect With Me
+
 <p align="center">
-  <a href="https://www.linkedin.com/in/ragulsg2338/">LinkedIn</a> ·
-  <a href="https://x.com/ragulsg2338">X</a> ·
-  <a href="https://leetcode.com/u/ragulsg23/">LeetCode</a> ·
-  <a href="mailto:ragulsg23@gmail.com">Email</a>
+  <a href="https://www.linkedin.com/in/ragulsg2338/">
+    <img src="https://img.shields.io/badge/LinkedIn-0066FF?style=flat-square&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://x.com/ragulsg2338">
+    <img src="https://img.shields.io/badge/X-111111?style=flat-square&logo=x&logoColor=white"/>
+  </a>
+  <a href="https://leetcode.com/u/ragulsg23/">
+    <img src="https://img.shields.io/badge/LeetCode-FF7900?style=flat-square&logo=leetcode&logoColor=white"/>
+  </a>
+  <a href="mailto:ragulsg23@gmail.com">
+    <img src="https://img.shields.io/badge/Email-6200EE?style=flat-square&logo=gmail&logoColor=white"/>
+  </a>
 </p>
 
-<p align="center"><b>Learning today. Innovating tomorrow.</b></p>
+<p align="center">
+  <b>Build. Grow. Serve.</b><br/>
+  Learning today. Innovating tomorrow.
+</p>
